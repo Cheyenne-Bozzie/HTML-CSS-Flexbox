@@ -1,0 +1,92 @@
+
+
+
+
+/*body*/
+
+/*navbar one*/
+nav.navbar-one ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
+
+/*navbar two*/
+nav.navbar-two ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: flex-end;
+}
+
+/*navbar three*/
+nav.navbar-three {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav.navbar-three div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav.navbar-three ul {
+    display: flex;
+    list-style-type: none;
+}
+
+/*navbar four*/
+nav.navbar-four {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav.navbar-four div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav.navbar-four ul.navbar-four-links {
+    display: flex;
+    list-style-type: none;
+    flex-grow: 1;
+}
+
+nav.navbar-four ul.navbar-four-button {
+    display: flex;
+    list-style-type: none;
+    gap: 15px;
+}
+
+/*navbar five*/
+nav.navbar-five {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav.navbar-five div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav.navbar-five ul {
+    display: flex;
+    list-style-type: none;
+    gap: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
